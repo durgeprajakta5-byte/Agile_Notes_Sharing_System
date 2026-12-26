@@ -14,6 +14,12 @@ A web-based application that allows student to upload,search,view and download s
 -Agile Board
 -Markdown
 
+#Feature -My Profile
+-Display avaliable notes with search and filter option 
+
+#Feature -My Uploaded Notes Pages
+-Display notes uploaded by the student with edit and delete option
+     
 #Feature-Registration Page
 Allows new students to create an account by entering their details.
 
