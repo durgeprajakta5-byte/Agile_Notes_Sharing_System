@@ -14,6 +14,9 @@ A web-based application that allows student to upload,search,view and download s
 -Agile Board
 -Markdown
 
+##Feature-Notes-Page
+-Upload Notes: Allows students to upload PDF notes with subject and semester details.
+-View All Notes: Displays available noted with search and filter options.
 #Feature -My Profile
 -Display avaliable notes with search and filter option 
 
