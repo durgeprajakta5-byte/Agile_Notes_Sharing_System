@@ -14,11 +14,15 @@ A web-based application that allows student to upload,search,view and download s
 -Agile Board
 -Markdown
 
+
+##Branching Strategy
+
 ##Feature-Notes-Page
 -Upload Notes: Allows students to upload PDF notes with subject and semester details.
 -View All Notes: Displays available noted with search and filter options.
+
 #Feature -My Profile
--Display avaliable notes with search and filter option 
+-Display available notes with search and filter option 
 
 #Feature -My Uploaded Notes Pages
 -Display notes uploaded by the student with edit and delete option
@@ -29,9 +33,9 @@ Allows new students to create an account by entering their details.
 #Feature-Dashboard
 Display uploaded notes, downloaded notes and recently shared study materials.
 
-##Branching Strategy
 ##Feature-Home-Page
-  - Display project information,latest notes and login/register options.
+Display project information,latest notes and login/register options.
+
 ##Feature-Login-Page
-  - Allows registered students to log in using email and password     
+Allows registered students to log in using email and password     
 
