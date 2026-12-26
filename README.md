@@ -18,8 +18,8 @@ A web-based application that allows student to upload,search,view and download s
 ##Branching Strategy
 
 #Feature-Notes-Page
--Upload Notes: Allows students to upload PDF notes with subject and semester details.
--View All Notes: Displays available noted with search and filter options.
+#Upload Notes: Allows students to upload PDF notes with subject and semester details.
+#View All Notes: Displays available noted with search and filter options.
 
 #Feature -My Profile
 -Display available notes with search and filter option 
