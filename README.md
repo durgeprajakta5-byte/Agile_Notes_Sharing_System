@@ -19,3 +19,9 @@ Allows new students to create an account by entering their details.
 
 #Feature-Dashboard
 Display uploaded notes, downloaded notes and recently shared study materials.
+##Branching Strategy
+##Feature-Home-Page
+  - Display project information,latest notes and login/register options.
+##Feature-Login-Page
+  - Allows registered students to log in using email and password     
+
