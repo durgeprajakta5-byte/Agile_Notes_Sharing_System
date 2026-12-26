@@ -20,4 +20,9 @@ A web-based application that allows student to upload,search,view and download s
 #Feature -My Uploaded Notes Pages
 -Display notes uploaded by the student with edit and delete option
      
+##Branching Strategy
+##Feature-Home-Page
+  - Display project information,latest notes and login/register options.
+##Feature-Login-Page
+  - Allows registered students to log in using email and password     
 
