@@ -14,3 +14,9 @@ A web-based application that allows student to upload,search,view and download s
 -Agile Board
 -Markdown
 
+##Branching Strategy
+##Feature-Home-Page
+  - Display project information,latest notes and login/register options.
+##Feature-Login-Page
+  - Allows registered students to log in using email and password     
+
