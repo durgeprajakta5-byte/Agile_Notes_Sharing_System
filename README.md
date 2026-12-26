@@ -17,7 +17,7 @@ A web-based application that allows student to upload,search,view and download s
 
 ##Branching Strategy
 
-##Feature-Notes-Page
+#Feature-Notes-Page
 -Upload Notes: Allows students to upload PDF notes with subject and semester details.
 -View All Notes: Displays available noted with search and filter options.
 
@@ -33,9 +33,9 @@ Allows new students to create an account by entering their details.
 #Feature-Dashboard
 Display uploaded notes, downloaded notes and recently shared study materials.
 
-##Feature-Home-Page
+#Feature-Home-Page
 Display project information,latest notes and login/register options.
 
-##Feature-Login-Page
+#Feature-Login-Page
 Allows registered students to log in using email and password     
 
