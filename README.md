@@ -40,3 +40,33 @@ Display project information,latest notes and login/register options.
 #Feature-Login-Page
 Allows registered students to log in using email and password     
 
+
+### 3\. Registration Page
+
+
+Internal:
+
+* As a student, I want to update my account details.
+
+* As an admin, I want to manage student accounts.
+
+External:
+
+* As a new student, I want to create an account.
+
+* As a visitor, I want to receive registration confirmation.
+
+### 4\. Student Dashboard
+
+Internal:
+
+* As a student, I want to view my uploaded notes.
+
+* As a student, I want to access recent notes.
+
+External:
+
+* As a visitor, I want to view available notes information.
+
+* As a visitor, I want to find login options.
+
