@@ -127,3 +127,42 @@ External:
 
 * As a visitor, I want to explore note titles.
 
+
+# User_Stories - Student Notes sharing System
+
+### 1\. Home Page
+
+Internal:
+
+* As a student, I want to access my dashboard to manage notes.
+
+* As an admin, I want to access the admin panel.
+
+External:
+
+* As a visitor, I want to view project information.
+
+* As a visitor, I want to explore available notes.
+
+### 2\. Login Page
+
+Internal:
+
+* As a student, I want to log in to my account.
+
+* As an admin, I want to log in securely.
+
+External:
+
+* As a visitor, I want to find the registration option.
+
+* As a visitor, I want to recover my password.
+
+
+
+
+
+
+
+
+
