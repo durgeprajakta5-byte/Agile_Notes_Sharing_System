@@ -157,7 +157,33 @@ External:
 * As a visitor, I want to find the registration option.
 
 * As a visitor, I want to recover my password.
+### 9\. Admin Dashboard
 
+Internal:
+
+* As an admin, I want to manage student accounts.
+
+* As an admin, I want to manage uploaded notes.
+
+External:
+
+* As a visitor, I want to view contact information.
+
+* As a student, I want to submit feedback.
+
+### 10\. About and Contact Page
+
+Internal:
+
+* As an admin, I want to view student feedback.
+
+* As an admin, I want to respond to queries.
+
+External:
+
+* As a visitor, I want to know about the project.
+
+* As a visitor, I want to submit queries.
 
 
 
