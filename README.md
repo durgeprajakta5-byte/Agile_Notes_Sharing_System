@@ -17,7 +17,77 @@ A web-based application that allows student to upload,search,view and download s
 
 ##Branching Strategy
 
-#Feature-Notes-Page
+#Feature-Notes-Page### 5\. Upload Notes Page
+
+Internal:
+
+    As a student, I want to upload PDF notes.
+
+
+    As an admin, I want to review uploaded notes.
+
+
+External:
+
+    As a visitor, I want to view upload instructions.
+
+
+    As a visitor, I want to register before uploading.
+
+
+### 6\. View All Notes Page
+
+Internal:
+
+    As a student, I want to search notes by subject.
+
+
+    As a student, I want to download PDF notes.
+
+
+External:
+
+    As a visitor, I want to browse available notes.
+
+
+    As a visitor, I want to view note details.
+
+
+### 7\. My Profile Page
+
+Internal:
+
+    As a student, I want to view my profile.
+
+
+    As a student, I want to update my details.
+
+
+External:
+
+    As a visitor, I want to view account requirements.
+
+
+    As a new user, I want to know registration details.
+
+
+### 8\. My Uploaded Notes Page
+
+Internal:
+
+    As a student, I want to view my uploaded notes.
+
+
+    As a student, I want to edit or delete notes.
+
+
+External:
+
+    As a visitor, I want to view public notes.
+
+
+    As a visitor, I want to explore note titles.
+
 #Feature-Upload Notes Allows students to upload PDF notes with subject and semester details.
 
 #Feature-View All Notes Displays available noted with search and filter options.
@@ -69,4 +139,60 @@ External:
 * As a visitor, I want to view available notes information.
 
 * As a visitor, I want to find login options.
+
+### 5\. Upload Notes Page
+
+Internal:
+
+* As a student, I want to upload PDF notes.
+
+* As an admin, I want to review uploaded notes.
+
+External:
+
+* As a visitor, I want to view upload instructions.
+
+* As a visitor, I want to register before uploading.
+
+### 6\. View All Notes Page
+
+Internal:
+
+* As a student, I want to search notes by subject.
+
+* As a student, I want to download PDF notes.
+
+External:
+
+* As a visitor, I want to browse available notes.
+
+* As a visitor, I want to view note details.
+
+### 7\. My Profile Page
+
+Internal:
+
+* As a student, I want to view my profile.
+
+* As a student, I want to update my details.
+
+External:
+
+* As a visitor, I want to view account requirements.
+
+* As a new user, I want to know registration details.
+
+### 8\. My Uploaded Notes Page
+
+Internal:
+
+* As a student, I want to view my uploaded notes.
+
+* As a student, I want to edit or delete notes.
+
+External:
+
+* As a visitor, I want to view public notes.
+
+* As a visitor, I want to explore note titles.
 
