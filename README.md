@@ -42,6 +42,7 @@ Display project information,latest notes and login/register options.
 Allows registered students to log in using email and password
 
 
+
 ### User Stories – Student Notes Sharing System
 
 ### 1\. Home Page
@@ -184,6 +185,18 @@ External:
 * As a visitor, I want to know about the project.
 
 * As a visitor, I want to submit queries.
+
+
+
+### Stakeholders and Their Roles – Student Notes Sharing System
+
+| Stakeholder       | Role                                                   |
+| ----------------- | ------------------------------------------------------ |
+| Admin             | Manages students, notes and overall system activities. |
+| Student           | Uploads, searches, views and downloads study notes.    |
+| Guest User        | Visits the website and explores available information. |
+| Project Developer | Develops, tests and maintains the application.         |
+| Faculty           | Guides students and provides study materials.          |
 
 
 
