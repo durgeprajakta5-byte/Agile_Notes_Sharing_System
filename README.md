@@ -198,6 +198,29 @@ External:
 * As a visitor, I want to submit queries.
 
 
+### Acceptance Criteria 
+
+1\. Home Page: The home page should display project information, navigation options and login/register buttons.
+
+2\. Login Page: Users should log in successfully using valid email and password.
+
+3\. Registration Page: New students should register by entering all required details.
+
+4\. Student Dashboard: Students should view their profile, uploaded notes and recent activities.
+
+5\. Upload Notes Page: Students should upload valid PDF notes with subject and semester details.
+
+6\. View All Notes Page: Students should search, view and download available notes.
+
+7\. My Profile Page: Students should view and update their personal information.
+
+8\. My Uploaded Notes Page: Students should view, edit and delete their uploaded notes.
+
+9\. Admin Dashboard: Admin should manage student accounts and uploaded notes.
+
+10\. About and Contact Page: Visitors should view project information and submit queries or feedback.
+
+
 
 
 
