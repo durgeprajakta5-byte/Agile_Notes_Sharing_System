@@ -221,6 +221,45 @@ External:
 10\. About and Contact Page: Visitors should view project information and submit queries or feedback.
 
 
+### Definition of Ready (DOR) 
+
+* Requirements of each page should be clearly defined.
+
+* User stories should be prepared and understood.
+
+* Acceptance criteria should be identified.
+
+* UI design and page layouts should be ready.
+
+* Database requirements should be finalized.
+
+* Required tools and technologies should be selected.
+
+* Tasks should be divided into development sprints.
+
+
+### Definition of Done (DoD) 
+
+* All required features are successfully developed.
+
+* All pages are properly designed and functional.
+
+* Login and registration work correctly.
+
+* Notes upload and download functions work properly.
+
+* Database operations are completed successfully.
+
+* All functionalities are tested.
+
+* Errors and bugs are fixed.
+
+* Acceptance criteria are satisfied.
+
+* Application is ready for final demonstration and submission.
+*
+
+
 
 
 
