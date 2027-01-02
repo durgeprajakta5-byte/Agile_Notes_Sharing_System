@@ -257,7 +257,7 @@ External:
 * Acceptance criteria are satisfied.
 
 * Application is ready for final demonstration and submission.
-*
+
 
 
 
