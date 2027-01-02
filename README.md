@@ -42,36 +42,35 @@ Display project information,latest notes and login/register options.
 Allows registered students to log in using email and password
 
 
-User_Stories - Student Notes sharing System
-1. Home Page
+### User Stories – Student Notes Sharing System
+
+### 1\. Home Page
 
 Internal:
 
-    As a student, I want to access my dashboard to manage notes.
+* As a student, I want to access my dashboard to manage notes.
 
-    As an admin, I want to access the admin panel.
+* As an admin, I want to access the admin panel.
 
 External:
 
-    As a visitor, I want to view project information.
+* As a visitor, I want to view project information.
 
-    As a visitor, I want to explore available notes.
+* As a visitor, I want to explore available notes.
 
-2. Login Page
+### 2\. Login Page
 
 Internal:
 
-    As a student, I want to log in to my account.
+* As a student, I want to log in to my account.
 
-    As an admin, I want to log in securely.
+* As an admin, I want to log in securely.
 
 External:
 
-    As a visitor, I want to find the registration option.
+* As a visitor, I want to find the registration option.
 
-    As a visitor, I want to recover my password.
-
-
+* As a visitor, I want to recover my password.
 
 ### 3\. Registration Page
 
